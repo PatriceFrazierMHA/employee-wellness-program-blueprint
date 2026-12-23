@@ -86,7 +86,7 @@ This portfolio project will include:
 - Program proposal
 - 90-day implementation roadmap
 - Proposed program budget
-- Employee engagement strategy
+- Employee engagement strategy - [Employee Engagement and Communication Strategy](employee-engagement-strategy.md)
 - KPI evaluation framework
 - Program evaluation dashboard
 
