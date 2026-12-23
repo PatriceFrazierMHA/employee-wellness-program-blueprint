@@ -78,17 +78,39 @@ All targets and results will be established as hypothetical planning assumptions
 - Performance Measurement
 - Continuous Quality Improvement
 
-## Project Deliverables
 
-This portfolio project will include:
+## Project Deliverables & Status
 
-- Wellness needs assessment
-- Program proposal
-- 90-day implementation roadmap
-- Proposed program budget
-- Employee engagement strategy - [Employee Engagement and Communication Strategy](employee-engagement-strategy.md)
-- KPI evaluation framework
-- Program evaluation dashboard
+| # | Deliverable | Status |
+|---|---|---|
+| 01 | [Project Overview](README.md) | Complete |
+| 02 | [Employee Wellness Survey](employee-wellness-survey.md) | Complete |
+| 03 | [Employee Wellness Needs Assessment](needs-assessment.md) | Complete |
+| 04 | [Executive Leadership Proposal](executive-program-proposal.md) | Complete |
+| 05 | [90-Day Implementation Roadmap](implementation-roadmap.md) | Complete |
+| 06 | [Employee Engagement and Communication Strategy](employee-engagement-strategy.md) | In Progress |
+| 07 | Program Budget and Financial Analysis (Excel) | Planned |
+| 08 | KPI and Performance Evaluation Framework | Planned |
+| 09 | Interactive Performance Dashboard (Excel) | Planned |
+
+**Project Completion:** 5 of 9 deliverables (56%)
+
+---
+
+## Project Development Roadmap
+
+```mermaid
+flowchart TD
+    A[Employee Needs Assessment] --> B[Strategic Program Design]
+    B --> C[Executive Leadership Proposal]
+    C --> D[Implementation Planning]
+    D --> E[Employee Engagement Strategy]
+    E --> F[Budget and Financial Management]
+    F --> G[KPI and Evaluation Framework]
+    G --> H[Performance Dashboard]
+    H --> I[Executive Evaluation and Continuous Improvement]
+```
+
 
 ## Disclaimer
 
